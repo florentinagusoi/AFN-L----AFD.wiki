@@ -1,0 +1,2 @@
+Mai intai este construita multimea de stari in care se poate ajunge din starea Qisi aplicand 0 sau mai multe lambda-tranzitii. Acest lucru va fi retinut in drum_Lambda. Urmatorul pas este realizarea tabelului propriu-zis de transformare in AFD. 
+Construiesc matricea "matrice" care are pe coloane literele din alfabetul automatului. Apoi, in matrice_AFD sunt retinute tranzitiile din noul automat.
